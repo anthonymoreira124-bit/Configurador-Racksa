@@ -1,7 +1,7 @@
 # Barreras contra inundación para galpones · 2026-11-28
 
 Formato imagen NUEVO: «interruptor de dos modos» (Llueve: panel puesto / Escampa: panel retirado), 2 fotos grandes apiladas.
-Video: «¿Tu galpón está listo para El Niño?» 15,9 s, 9:16 (gancho con lluvia y relámpago → 4 pasos → marca → cierre oficial).
+Video: «¿Tu galpón está listo para El Niño?» 20,4 s, 9:16 (gancho con lluvia y relámpago → 4 pasos → marca → cierre oficial).
 
 ## Caption (imagen y video)
 🌧️ Llega El Niño y tu galpón no puede parar.
