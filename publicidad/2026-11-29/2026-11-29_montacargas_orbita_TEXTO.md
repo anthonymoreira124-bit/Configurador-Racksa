@@ -5,8 +5,8 @@
 Todo para mover tu carga, en un solo lugar 🚜
 
 ✅ Montacargas y apiladores eléctricos
-✅ Canastillas para montacargas y baterías de tracción
-✅ Racks selectivos para ordenar tu bodega
+✅ Canastillas para montacargas
+✅ Racks selectivos y montajes a nivel nacional
 
 💡 Eléctricos, silenciosos y con atención a nivel nacional.
 
