@@ -1,22 +1,23 @@
-# Reel «Limnímetro» — Barreras contra inundación (2026-11-30)
+# Reel «Limnímetro» v3: barreras contra inundación (2026-11-30)
 
-Formato NUEVO: regla de nivel de agua fija a la derecha (0,0–0,8 m). Gancho con lluvia y trueno: el agua sube a 0,30 m y llega a la puerta. Se drena y se muestran 3 pasos reales (marco con pernos → silicón y cauchos → panel removible). En la foto final el agua sube y se detiene justo en el borde del panel: 0,70 m. Cierre con logo, líneas y envíos. 25 s, 9:16, música MusicGen nueva + efectos (lluvia, trueno, agua, golpe metálico).
+Formato: regla de nivel de agua (sin medidas) a la derecha. Gancho con lluvia en un galpón → GALPONES (portón grande) → BODEGAS (marco anclado con pernos) → CASAS (foto WA0028) → PANEL ESTRUCTURADO → el agua sube y se detiene en el panel → cierre de marca → pantalla de cierre. 25 s, 9:16.
+v3: se quitó la altura de 0,70 m (es regulable) y el material; se agregaron fotos reales de galpón, bodega y casa.
 
-## Texto para publicar (IG / TikTok / Facebook)
+## Texto para publicar
 
-¿El agua entra por tu puerta cada vez que llueve? 🌧️
+¿El agua entra a tu galpón, bodega o casa cada vez que llueve? 🌧️
 
-Con nuestro sistema de barreras contra inundación:
-✅ El marco se ancla al marco de tu puerta con pernos
-✅ Sellado con silicón y cauchos por dentro
+Nuestro sistema de barreras contra inundación:
+✅ Marco anclado a tu puerta o portón con pernos
+✅ Sellado con cauchos para que el agua no pase
+✅ Panel estructurado, resistente a grandes volúmenes de agua
+✅ Altura a la medida de tu necesidad
 ✅ Panel removible: lo colocas cuando llueve y lo retiras cuando escampa
-✅ Hasta 0,70 m de alto (medida estándar 1,10 × 0,70 m)
 
-🏠 Casas · 🏭 Bodegas · 🚚 Galpones
-Línea industrial en acero inoxidable · Línea hogar en acero galvanizado
-📦 Envíos a nivel nacional
+🏭 Galpones · 📦 Bodegas · 🏠 Casas
+🚚 Envíos a nivel nacional
 
-💡 Prepárate antes de que llegue El Niño. Protegemos lo que más quieres.
+💡 Prepárate antes de que llegue El Niño. Protegemos lo que más te importa.
 
 📞 099 182 0185
 📞 099 399 9091
@@ -24,6 +25,4 @@ Línea industrial en acero inoxidable · Línea hogar en acero galvanizado
 📩 proyectos@racksaecuador.com.ec
 🌐 www.racksaecuador.com.ec
 
-#RacksaEcuador #BarrerasContraInundacion #FenomenoDelNiño #Ecuador #Inundaciones
-
-Fuente: fuente_2026-11-30_limnimetro_barreras (render.py PIL+ffmpeg, sfx.py, mg.py).
+#RacksaEcuador #BarrerasContraInundacion #FenomenoDelNiño #Galpones #Ecuador
