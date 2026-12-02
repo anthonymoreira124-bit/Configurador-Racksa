@@ -4,7 +4,7 @@
 Tu galpón, completo: del techo al piso. 🏭
 
 ✅ Arriba: extractores eólicos para un aire más fresco
-✅ Abajo: piso epóxico resistente y fácil de limpiar
+✅ Abajo: rack selectivo y piso epóxico que brilla
 ✅ Un mismo aliado para toda tu nave
 
 💡 Diseñamos, implementamos y mantenemos bodegas que producen más.
@@ -25,7 +25,7 @@ Una nave que funciona bien se piensa completa: desde la cubierta hasta el piso.
 En Racksa Ecuador atendemos ambos frentes, con un mismo equipo y a nivel nacional:
 
 ✅ Arriba: extractores eólicos para renovar el aire de la nave
-✅ Abajo: piso epóxico resistente, brillante y fácil de limpiar
+✅ Abajo: rack selectivo y piso epóxico resistente que brilla
 ✅ Un mismo aliado para toda tu nave
 
 💡 Diseñamos, implementamos y mantenemos bodegas que producen más.

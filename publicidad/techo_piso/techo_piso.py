@@ -35,7 +35,7 @@ def bloque(y,h,f,k,t,cx=.5,cy=.5):
     return y+17*S
 h=400*S
 c1=bloque(232*S,h,'150zbpNfVYYtV6g5k48Z7qcZSBTrzM0VY.jpg','ARRIBA:','aire fresco con extractores eólicos',.5,.55)
-c2=bloque(696*S,h,'1P1dL7YrMG1dZCQ6DIipyAz0V75eoO0kT.jpg','ABAJO:','piso epóxico que brilla',.5,.75)
+c2=bloque(696*S,h,'1P1dL7YrMG1dZCQ6DIipyAz0V75eoO0kT.jpg','ABAJO:','rack selectivo y piso epóxico que brilla',.5,.75)
 # línea dorada vertical que une techo y piso
 d=ImageDraw.Draw(bg); lx=18*S
 d.line((lx,c1,lx,c2),fill=GOLD,width=4*S)
@@ -62,9 +62,26 @@ d.rectangle((0,fy,W,H),fill=NAVY); d.rectangle((0,fy,W,fy+5*S),fill=GOLD)
 LT=(215,225,240)
 # columna 1: teléfonos apilados
 d.text((X0,fy+22*S),'LLÁMANOS',font=PB(15),fill=GOLD)
+def wa(sz):
+    Z=sz*4; ic=Image.new('RGBA',(Z,Z),(0,0,0,0)); di=ImageDraw.Draw(ic)
+    di.ellipse((0,0,Z-1,Z-1),fill=(37,211,102))
+    c=Z/2; r=Z*.30; lw=int(Z*.065)
+    di.polygon([(c-r*.80,c+r*.45),(c-r*1.12,c+r*1.12),(c-r*.30,c+r*.85)],fill=WHITE)
+    di.ellipse((c-r,c-r,c+r,c+r),outline=WHITE,width=lw)
+    # auricular: arco grueso con extremos redondeados
+    hr=r*.50; hw=int(Z*.085)
+    di.arc((c-hr,c-hr,c+hr,c+hr),100,220,fill=WHITE,width=hw)
+    import math
+    for ang in (100,220):
+        a_=math.radians(ang); px=c+(hr-hw/2)*math.cos(a_); py=c+(hr-hw/2)*math.sin(a_)
+        e=hw*.75; di.ellipse((px-e,py-e,px+e,py+e),fill=WHITE)
+    return ic.resize((sz,sz),Image.LANCZOS)
+ic=wa(27*S)
 for i,t in enumerate(['099 182 0185','099 399 9091','093 995 7939']):
-    d.text((X0,fy+46*S+i*36*S),t,font=PB(27),fill=WHITE)
-c2x=X0+262*S; d.line((c2x,fy+26*S,c2x,H-24*S),fill=GOLD,width=2*S)
+    yy=fy+46*S+i*36*S
+    bg.alpha_composite(ic,(X0,yy+6*S)); d=ImageDraw.Draw(bg)
+    d.text((X0+36*S,yy),t,font=PB(27),fill=WHITE)
+c2x=X0+292*S; d.line((c2x,fy+26*S,c2x,H-24*S),fill=GOLD,width=2*S)
 # columna 2: correo y web
 cx2=c2x+26*S
 d.text((cx2,fy+22*S),'ESCRÍBENOS',font=PB(15),fill=GOLD)
