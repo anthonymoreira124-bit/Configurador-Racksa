@@ -33,9 +33,9 @@ def bloque(y,h,f,k,t,cx=.5,cy=.5):
     d=ImageDraw.Draw(bg); d.rectangle((X0,py,W-X0,py+h),fill=NAVY)
     b=6*S; bg.paste(cover(f,W-2*X0-2*b,h-2*b,cx,cy),(X0+b,py+b))
     return y+17*S
-h=418*S
+h=400*S
 c1=bloque(232*S,h,'150zbpNfVYYtV6g5k48Z7qcZSBTrzM0VY.jpg','ARRIBA:','aire fresco con extractores eólicos',.5,.55)
-c2=bloque(712*S,h,'1vYAQoF2V_m96yfd_k9cBSpONcWm1PCOr.jpg','ABAJO:','piso epóxico que brilla',.5,.62)
+c2=bloque(696*S,h,'1P1dL7YrMG1dZCQ6DIipyAz0V75eoO0kT.jpg','ABAJO:','piso epóxico que brilla',.5,.75)
 # línea dorada vertical que une techo y piso
 d=ImageDraw.Draw(bg); lx=18*S
 d.line((lx,c1,lx,c2),fill=GOLD,width=4*S)
@@ -57,16 +57,28 @@ def mapa(w,caja,fill=GOLD,borde=NAVY,lw=1.6):
             xy=[pt(*q[:2]) for q in an]
             if len(xy)>2: dm.line(xy+[xy[0]],fill=borde+(255,),width=int(lw*S),joint='curve')
     return im
-d=ImageDraw.Draw(bg); fy=1200*S
+d=ImageDraw.Draw(bg); fy=1170*S
 d.rectangle((0,fy,W,H),fill=NAVY); d.rectangle((0,fy,W,fy+5*S),fill=GOLD)
-d.text((X0,fy+30*S),'099 182 0185  ·  099 399 9091  ·  093 995 7939',font=PB(26),fill=WHITE)
-d.text((X0,fy+76*S),'proyectos@racksaecuador.com.ec   ·   www.racksaecuador.com.ec',font=PM(20),fill=(215,225,240))
-m=mapa(116*S,(-81.15,-75.15,-5.05,1.5)); mx=W-X0-m.width; my=fy+(H-fy-m.height)//2+3*S
+LT=(215,225,240)
+# columna 1: teléfonos apilados
+d.text((X0,fy+22*S),'LLÁMANOS',font=PB(15),fill=GOLD)
+for i,t in enumerate(['099 182 0185','099 399 9091','093 995 7939']):
+    d.text((X0,fy+46*S+i*36*S),t,font=PB(27),fill=WHITE)
+c2x=X0+262*S; d.line((c2x,fy+26*S,c2x,H-24*S),fill=GOLD,width=2*S)
+# columna 2: correo y web
+cx2=c2x+26*S
+d.text((cx2,fy+22*S),'ESCRÍBENOS',font=PB(15),fill=GOLD)
+d.text((cx2,fy+48*S),'proyectos@racksaecuador.com.ec',font=PM(19),fill=WHITE)
+d.text((cx2,fy+92*S),'VISÍTANOS',font=PB(15),fill=GOLD)
+d.text((cx2,fy+118*S),'www.racksaecuador.com.ec',font=PM(19),fill=WHITE)
+# columna 3: mapa
+m=mapa(112*S,(-81.15,-75.15,-5.05,1.5)); mx=W-X0-m.width; my=fy+(H-fy-m.height)//2+3*S
+c3x=mx-150*S; d.line((c3x,fy+26*S,c3x,H-24*S),fill=GOLD,width=2*S)
 bg.alpha_composite(m,(mx,my))
-g=mapa(34*S,(-92.1,-89.2,-1.5,0.7),lw=1.0); bg.alpha_composite(g,(mx-26*S,my+10*S))
+g=mapa(32*S,(-92.1,-89.2,-1.5,0.7),lw=1.0); bg.alpha_composite(g,(mx-24*S,my+10*S))
 d=ImageDraw.Draw(bg)
-d.text((mx-38*S,fy+40*S),'A NIVEL',font=PB(18),fill=GOLD,anchor='ra')
-d.text((mx-38*S,fy+64*S),'NACIONAL',font=PB(18),fill=GOLD,anchor='ra')
-d.text((mx-38*S,fy+92*S),'24 provincias',font=PM(15),fill=(215,225,240),anchor='ra')
+d.text((c3x+18*S,fy+48*S),'A NIVEL',font=PB(18),fill=GOLD)
+d.text((c3x+18*S,fy+72*S),'NACIONAL',font=PB(18),fill=GOLD)
+d.text((c3x+18*S,fy+100*S),'24 provincias',font=PM(14),fill=LT)
 out=bg.convert('RGB'); out.save('techo_piso_2x.jpg',quality=95)
 out.resize((1080,1350),Image.LANCZOS).filter(ImageFilter.UnsharpMask(0.6,40,1)).save('techo_piso.jpg',quality=96)
