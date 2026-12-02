@@ -1,13 +1,12 @@
 # Soluciones integrales para tu bodega — textos
 
 ## Instagram
-¿Tu bodega necesita de todo? Lo tenemos en un solo lugar. 🏭
+Todo lo que tu bodega necesita, de un mismo aliado. 🤝
 
-✅ Racks selectivos y escaleras tipo avión
-✅ Apiladores eléctricos
-✅ Piso epóxico
-✅ Canastillas para montacargas
-✅ Montacargas
+✅ Racks y escaleras tipo avión
+✅ Racks y apiladores eléctricos
+✅ Canastillas y montacargas
+✅ Piso epóxico, racks y escaleras
 
 💡 Diseñamos, implementamos y mantenemos bodegas que producen más.
 
@@ -24,13 +23,12 @@ CALIDAD Y CONFIANZA A TIEMPO
 ## LinkedIn
 Una bodega funciona bien cuando todo trabaja en conjunto: almacenamiento, acceso, piso y equipos de carga.
 
-En Racksa Ecuador lo reunimos en un solo proveedor, con atención a nivel nacional:
+Con Racksa Ecuador tienes un mismo aliado para todo, con atención a nivel nacional:
 
-✅ Racks selectivos y escaleras tipo avión
-✅ Apiladores eléctricos
-✅ Piso epóxico
-✅ Canastillas para montacargas
-✅ Montacargas
+✅ Racks y escaleras tipo avión
+✅ Racks y apiladores eléctricos
+✅ Canastillas y montacargas
+✅ Piso epóxico, racks y escaleras
 
 💡 Diseñamos, implementamos y mantenemos bodegas que producen más.
 

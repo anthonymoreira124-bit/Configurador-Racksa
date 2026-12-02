@@ -18,7 +18,7 @@ lg=Image.open(R+'logo/navidad/RACKSA_LOGO_NAVIDAD_OFICIAL_circular.png').convert
 ls=196*S; lg=lg.resize((ls,ls),Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.5,70,2))
 ring=Image.new('RGBA',(ls+10*S,ls+10*S),(0,0,0,0)); ImageDraw.Draw(ring).ellipse((0,0,ls+10*S-1,ls+10*S-1),fill=NAVY+(255,))
 bg.alpha_composite(ring,(W-X0-ls-5*S,20*S)); bg.alpha_composite(lg,(W-X0-ls,25*S))
-d.text((X0,38*S),'TODO PARA TU BODEGA, EN UN SOLO LUGAR',font=PB(19),fill=BLUE)
+d.text((X0,38*S),'TODO DE UN MISMO ALIADO',font=PB(19),fill=BLUE)
 d.rectangle((X0,72*S,X0+70*S,76*S),fill=GOLD)
 d.text((X0,86*S),'Soluciones integrales',font=PB(56),fill=NAVY)
 d.text((X0,152*S),'para tu bodega',font=PB(56),fill=BLUE)
@@ -38,13 +38,11 @@ def separador(x,y,w,h,f,num,lab,cx=.5,cy=.5,fs=21,tabw=None):
     by=y+th; dd.rectangle((x,by,x+w,y+h),fill=NAVY)
     b=6*S; ph=cover(f,w-2*b,h-th-2*b,cx,cy); bg.paste(ph,(x+b,by+b))
 G=20*S; CW=1000*S
-w2=(CW-G)//2; y1=242*S; h1=612*S
-separador(X0,y1,w2,h1,'hearth_IMG-20261202-WA0011_escalera_rack.jpg','01','RACKS Y ESCALERAS',.35,.55)
-separador(X0+w2+G,y1,w2,h1,'hearth_IMG-20261202-WA0040_apilador.jpg','02','APILADORES',.55,.6)
-w3=(CW-2*G)//3; y2=y1+h1+22*S; h2=1212*S-y2
-separador(X0,y2,w3,h2,'hearth_95cae7bb_IMG-20260714-WA0021.jpg','03','PISO EPÓXICO',.5,.62,fs=19,tabw=w3)
-separador(X0+w3+G,y2,w3,h2,'hearth_2cab1385_canastilla_azul_montacargas.jpg','04','CANASTILLAS',.5,.72,fs=19,tabw=w3)
-separador(X0+2*(w3+G),y2,w3,h2,'1nD-ZRi2iYgI7mB7GyyyKONBgNfbKMcs3.jpg','05','MONTACARGAS',.6,.5,fs=19,tabw=w3)
+w2=(CW-G)//2; y1=242*S; hh=(1212*S-y1-22*S)//2; y2=y1+hh+22*S
+separador(X0,y1,w2,hh,'hearth_IMG-20261202-WA0011_escalera_rack.jpg','01','RACKS Y ESCALERAS',.3,.6,fs=20)
+separador(X0+w2+G,y1,w2,hh,'18Ahi5X9mVLJb5XjeX2Rq1sctXGtsfQJM.jpg','02','RACKS Y APILADORES',.5,.45,fs=20)
+separador(X0,y2,w2,hh,'hearth_2cab1385_canastilla_azul_montacargas.jpg','03','CANASTILLAS Y MONTACARGAS',.5,.68,fs=20,tabw=w2)
+separador(X0+w2+G,y2,w2,hh,'11pDf87TLr70MzOOXDyYz3IFoaC1uxwDA.jpg','04','PISO, RACKS Y ESCALERAS',.5,.62,fs=20,tabw=w2)
 # pie navy
 d=ImageDraw.Draw(bg); fy=1232*S
 d.rectangle((0,fy,W,H),fill=NAVY); d.rectangle((0,fy,W,fy+5*S),fill=GOLD)
