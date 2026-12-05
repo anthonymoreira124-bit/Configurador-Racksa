@@ -65,6 +65,8 @@ def prep_reel():
     P=papel(W,H); P=P.convert('RGBA'); cinta(P,W//2-170,760); PAPEL=P
     ETQ=etiqueta(1.25)
     FT=foto(FOTO,cx=0.35,cy=0.5)
+    global VID
+    VID=clip(BANCO+'videos/hearth_fcd733ee_proyecto_recorrido.mp4',5.5,T_FOTO+0.2)  # recorrido bodega terminada (v2)
     ys=list(range(0,H+40,30)); jx=jag(len(ys),38,11)
     JX=[(W*0.60+jx[i]+(y-H/2)*0.05,y) for i,y in enumerate(ys)]
 
@@ -80,7 +82,7 @@ def mitad(lado,gap_y,gap,fib=True):
     return lay
 
 def f_regalo(t):
-    base=push(FT,0,1.0,1.0).convert('RGBA')
+    base=VID[0].convert('RGBA')
     if t<T_SHAKE:
         im=Image.new('RGBA',(W,H)); ang=0.7*math.sin(t*9)*min(1,t/0.6); P=PAPEL.rotate(ang,Image.BICUBIC,expand=False,fillcolor=BLUE+(255,)).resize((int(W*1.04),int(H*1.04)))
         im.paste(P,(-int(W*0.02),-int(H*0.02)))
@@ -115,7 +117,7 @@ GB=None
 def f_foto(tt):
     global GB
     if GB is None: GB=grad_bottom(860,240)
-    im=push(FT,tt/T_FOTO,1.0,1.08,dy=-0.2).convert('RGBA'); im.alpha_composite(GB)
+    im=push(VID[min(len(VID)-1,int(tt*FPS))],1,1.0,1.0+0.04*tt/T_FOTO).convert('RGBA'); im.alpha_composite(GB)
     X=70; d=DD(im)
     a=int(255*ease((tt-0.3)/0.4))
     d.text((X,1180),'E L   M E J O R   R E G A L O   P A R A   T U   E M P R E S A',font=B(30),fill=GOLD+(a,))
